@@ -10,11 +10,11 @@
 | Location | JUD. MUREŞ, MUN. TÂRGU MUREŞ, STR. FRUNZEI, NR.4A |
 | Website | [https://lateralgroup.com](https://lateralgroup.com) |
 | Careers | [https://careers.lateralgroup.com](https://careers.lateralgroup.com) |
-| Last Scraped | 2026-12-10 |
+| Last Scraped | 2026-12-11 |
 
 ## Current Job Listings (7)
 
-_Generated: 2026-12-10T22:17:19.752Z_
+_Generated: 2026-12-11T23:09:36.620Z_
 
 ### Senior Frontend Engineer (Romania)
 
