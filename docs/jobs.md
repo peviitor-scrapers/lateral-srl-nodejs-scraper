@@ -14,7 +14,7 @@
 
 ## Current Job Listings (7)
 
-_Generated: 2026-12-16T02:08:18.404Z_
+_Generated: 2026-12-16T16:57:46.456Z_
 
 ### Senior Frontend Engineer (Romania)
 
