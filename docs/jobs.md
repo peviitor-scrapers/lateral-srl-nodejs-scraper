@@ -7,14 +7,14 @@
 | CIF | 23067611 |
 | Brand | Lateral Group |
 | Status | activ |
-| Location | București |
+| Location | JUD. MUREŞ, MUN. TÂRGU MUREŞ, STR. FRUNZEI, NR.4A |
 | Website | [https://lateralgroup.com](https://lateralgroup.com) |
 | Careers | [https://careers.lateralgroup.com](https://careers.lateralgroup.com) |
-| Last Scraped | 2026-12-25 |
+| Last Scraped | 2026-12-26 |
 
 ## Current Job Listings (7)
 
-_Generated: 2026-12-25T13:27:24.180Z_
+_Generated: 2026-12-26T12:45:25.332Z_
 
 ### Senior Frontend Engineer (Romania)
 
